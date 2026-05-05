@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "ferroviaire_V1",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 69382, "insee": "69382", "communes_nom": "LYON", "communes_created": null, "communes_updated": null, "ID_Projet": "202", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Lyon" }, "geometry": { "type": "Point", "coordinates": [ 4.840298825600255, 45.744729885938987 ] } },
+{ "type": "Feature", "properties": { "id": 76540, "insee": "76540", "communes_nom": "ROUEN", "communes_created": null, "communes_updated": null, "ID_Projet": "181", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Rouen" }, "geometry": { "type": "Point", "coordinates": [ 1.088781865929171, 49.438903421253791 ] } },
+{ "type": "Feature", "properties": { "id": 67482, "insee": "67482", "communes_nom": "STRASBOURG", "communes_created": null, "communes_updated": null, "ID_Projet": "200", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Strasbourg" }, "geometry": { "type": "Point", "coordinates": [ 7.735143414890635, 48.584814394333087 ] } },
+{ "type": "Feature", "properties": { "id": 37261, "insee": "37261", "communes_nom": "TOURS", "communes_created": null, "communes_updated": null, "ID_Projet": "182", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Tours" }, "geometry": { "type": "Point", "coordinates": [ 0.695259562965541, 47.387884228680036 ] } },
+{ "type": "Feature", "properties": { "id": 13201, "insee": "13201", "communes_nom": "MARSEILLE", "communes_created": null, "communes_updated": null, "ID_Projet": "194", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Marseille" }, "geometry": { "type": "Point", "coordinates": [ 5.378378877699327, 43.296872893049184 ] } },
+{ "type": "Feature", "properties": { "id": 34172, "insee": "34172", "communes_nom": "MONTPELLIER", "communes_created": null, "communes_updated": null, "ID_Projet": "193", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Montpellier" }, "geometry": { "type": "Point", "coordinates": [ 3.879791173856637, 43.604442948911455 ] } },
+{ "type": "Feature", "properties": { "id": 38185, "insee": "38185", "communes_nom": "GRENOBLE", "communes_created": null, "communes_updated": null, "ID_Projet": "176", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Grenoble" }, "geometry": { "type": "Point", "coordinates": [ 5.732055455770606, 45.185566251352647 ] } },
+{ "type": "Feature", "properties": { "id": 42218, "insee": "42218", "communes_nom": "SAINT ETIENNE", "communes_created": null, "communes_updated": null, "ID_Projet": "189", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Saint Etienne" }, "geometry": { "type": "Point", "coordinates": [ 4.38804967520416, 45.439742104806221 ] } },
+{ "type": "Feature", "properties": { "id": 44109, "insee": "44109", "communes_nom": "NANTES", "communes_created": null, "communes_updated": null, "ID_Projet": "175", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Nantes" }, "geometry": { "type": "Point", "coordinates": [ -1.541944402399429, 47.218198640960843 ] } },
+{ "type": "Feature", "properties": { "id": 74012, "insee": "74012", "communes_nom": "ANNEMASSE", "communes_created": null, "communes_updated": null, "ID_Projet": "186", "Type_ouvrage": "Tramway", "nom_projet": "Tramway de Annemasse" }, "geometry": { "type": "Point", "coordinates": [ 6.236481443575669, 46.1999334303297 ] } }
+]
+}
